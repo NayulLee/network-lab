@@ -1,6 +1,6 @@
 # ***04-dns-hierarchy***
 ## 1. 실습 목적
-- 학습 개념 정리: [`concepts.md`](./concepts.md)
+- 학습 개념 정리: [`concepts.md`](concepts.md)
 
 학습한 내용을 바탕으로, 도메인 계층 구조(루트 → TLD → 권한 DNS), `NS` 레코드 위임, 권한 없는 응답(`Non-authoritative answer`), 그리고 재귀 DNS 서버의 캐시 및 TTL 동작을 직접 확인한다.
 
